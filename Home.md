@@ -9,7 +9,6 @@ To output the full dot file, run:
 python3 visualize.py -o sample/precice sample/precice-config.xml
 xdot sample/precice
 ```
-[[images/precice_base.jpeg]]
 [[images/precice_base.svg]]
 
 You should now see a complicated diagram with many connections, which may contain redundant information.
@@ -21,7 +20,8 @@ python3 visualize.py --data-access=merged -o sample/precice sample/precice-confi
 xdot sample/precice
 ```
 
-[[images/precice_maccess.jpeg]]
+[[images/precice_maccess.svg]]
+
 We now see that the data access connections have now been merged to a single connection between the participants
 and the meshes. 
 
@@ -32,7 +32,8 @@ python3 visualize.py --data-access=merged --data-exchange=merged -o sample/preci
 xdot sample/precice
 ```
 
-[[images/precice_maccess_mexchange.jpeg]]
+[[images/precice_maccess_mexchange.svg]]
+
 We now see a simplified diagram with a quick overview of the various relationship between the components of the preCICE coupling. 
 
 We can now get rid of the coupling scheme and communicator info for a nicer diagram with:
@@ -41,4 +42,4 @@ We can now get rid of the coupling scheme and communicator info for a nicer diag
 python3 visualize.py --data-access=merged --data-exchange=merged  --cplschemes=hide --communicators=hide -o sample/precice sample/precice-config.xml
 xdot sample/precice
 ```
-[[images/precice_maccess_mexchange_hcpl_hcomm.jpeg]]
+[[images/precice_maccess_mexchange_hcpl_hcomm.svg]]
