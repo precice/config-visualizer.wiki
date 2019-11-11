@@ -31,7 +31,7 @@ python3 visualize.py --data-access=merged --data-exchange=merged -o sample/preci
 xdot sample/precice
 ```
 
-[[precice_maccess_mexchange.jpeg]]
+[[images/precice_maccess_mexchange.jpeg]]
 We now see a simplified diagram with a quick overview of the various relationship between the components of the preCICE coupling. 
 
 We can now get rid of the coupling scheme and communicator info for a nicer diagram with:
@@ -40,4 +40,4 @@ We can now get rid of the coupling scheme and communicator info for a nicer diag
 python3 visualize.py --data-access=merged --data-exchange=merged  --cplschemes=hide --communicators=hide -o sample/precice /sample/precice-config.xml
 xdot sample/precice
 ```
-[[precice_maccess_mexchange_hcpl_hcomm.jpeg]]
+[[images/precice_maccess_mexchange_hcpl_hcomm.jpeg]]
