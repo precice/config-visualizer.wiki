@@ -6,7 +6,7 @@ assumes that the setup instruction have been completed.
 A sample use case is included in `ROOT/sample/precice-config.xml`, which is used in this example.
 To output the full dot file, run:
 ```
-python3 visualize.py -o sample/precice sample/precice-config.xml
+precice-config-visualizer -o sample/precice sample/precice-config.xml
 xdot sample/precice
 ```
 [[images/precice_base.svg]]
@@ -16,7 +16,7 @@ Let's say we are confident that data-access information is accurate. We can now 
 We run the the same code with the `--data-access=merged` option.
 
 ```
-python3 visualize.py --data-access=merged -o sample/precice sample/precice-config.xml
+precice-config-visualizer --data-access=merged -o sample/precice sample/precice-config.xml
 xdot sample/precice
 ```
 
@@ -39,7 +39,7 @@ We now see a simplified diagram with a quick overview of the various relationshi
 We can now get rid of the coupling scheme and communicator info for a nicer diagram with:
 
 ```
-python3 visualize.py --data-access=merged --data-exchange=merged  --cplschemes=hide --communicators=hide -o sample/precice sample/precice-config.xml
+precice-config-visualizer --data-access=merged --data-exchange=merged  --cplschemes=hide --communicators=hide -o sample/precice sample/precice-config.xml
 xdot sample/precice
 ```
 [[images/precice_maccess_mexchange_hcpl_hcomm.svg]]
