@@ -30,9 +30,9 @@ xdot sample/precice
 ```
 We now see a simplified diagram with a quick overview of the various relationship between the components of the preCICE coupling. 
 
-We can now get rid of the coupling scheme for a nicer diagram with:
+We can now get rid of the coupling scheme and communicator info for a nicer diagram with:
 
 ```
-python3 visualize.py --data-access=merged --data-exchange=merged  --cplscheme=hide -o sample/precice /sample/precice-config.xml
+python3 visualize.py --data-access=merged --data-exchange=merged  --cplschemes=hide --communicators=hide -o sample/precice /sample/precice-config.xml
 xdot sample/precice
 ```
